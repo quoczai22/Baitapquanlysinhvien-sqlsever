@@ -1,0 +1,37 @@
+# Ignore build directories
+build/
+*/build/
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# Qt Creator user-specific files
+*.pro.user
+*.user
+*.autosave
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_log
+.ninja_deps
+
+# Qt auto-generated files
+*_autogen/
+mocs_compilation.cpp
+qrc_*.cpp
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
